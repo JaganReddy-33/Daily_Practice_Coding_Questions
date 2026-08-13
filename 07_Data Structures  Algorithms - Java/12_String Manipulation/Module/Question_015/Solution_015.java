@@ -9,12 +9,12 @@ public class Main {
         StringBuilder sb = new StringBuilder();
         for(int i=0; i<input.length(); i++){
             char ch = input.charAt(i);
-            boolean isSpeChar = !Character.isLetterOrDigit(ch);
-
-            if(!isSpeChar){
+            boolean isNumeric = Character.isDigit(ch);
+            if(!isNumeric){
                 sb.append(ch);
             }
         }
         System.out.print(sb.toString());
+       
     }
 }
