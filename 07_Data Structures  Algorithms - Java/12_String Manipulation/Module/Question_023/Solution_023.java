@@ -5,6 +5,17 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         String input = scanner.nextLine();
         
-        System.out.println(input.trim());
+        boolean[] seen = new boolean[256];
+        StringBuilder sb = new StringBuilder();
+        
+        for (int i = 0; i < input.length(); i++) {
+            char ch = input.charAt(i);
+            if (!seen[ch]) {
+                seen[ch] = true;
+                sb.append(ch);
+            }
+        }
+        
+        System.out.println(sb.toString());
     }
 }

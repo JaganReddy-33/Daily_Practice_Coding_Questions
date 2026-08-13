@@ -1,18 +1,18 @@
-# Trim Whitespaces
+# Remove Duplicate Characters
 
-**Question ID:** `64b0c9598bb483aa7c091883`
+**Question ID:** `64b0d4333194660f037d0252`
 
 ## Description
 
-Given a string, trim the leading and trailing whitespaces.
+Given a lowercase string, remove duplicate characters from it.
 
 ## Input Format
 
-The input consists of a single line containing a string, S.
+The input consists of a single line containing a lowercase string, S.
 
 ## Output Format
 
-Print a single string with no leading and trailing whitespaces.
+Print the string after removing duplicate characters from the given string.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Print a single string with no leading and trailing whitespaces.
 
 **Input**
 ```text
-Hello
+hello
 ```
 
 **Output**
 ```text
-Hello
+helo
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-Trim
+programming
 ```
 
 **Output**
 ```text
-Trim
+progamin
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:58:01Z
+**Submitted at:** 2026-08-13 12:57:46Z
