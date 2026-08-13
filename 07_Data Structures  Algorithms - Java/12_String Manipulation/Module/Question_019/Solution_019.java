@@ -4,8 +4,11 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         String input = scanner.nextLine();
-        
-        String result = input.replaceAll("[A-Z]", "#");
-        System.out.println(result);
+
+        for(int i=0; i<input.length(); i++){
+            char ch = input.charAt(i);
+            System.out.print((int)ch+" ");
+        }
+       
     }
 }

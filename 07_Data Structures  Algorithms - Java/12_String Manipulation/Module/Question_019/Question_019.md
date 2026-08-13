@@ -1,18 +1,18 @@
-# Replace Uppercase Letters
+# String to ASCII Converter
 
-**Question ID:** `64afe9238bb483aa7cd71fb2`
+**Question ID:** `64906fcb1b7101653bcf7156`
 
 ## Description
 
-Given a string, replace all uppercase letters with '#' characters.
+Converts a given string to its corresponding ASCII values.
 
 ## Input Format
 
-The input consists of a single line containing a string, S.
+The input consists of a single line containing a string.
 
 ## Output Format
 
-Print a single string with all uppercase letters replaced by '#'.
+Output the ASCII values separated by spaces.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Print a single string with all uppercase letters replaced by '#'.
 
 **Input**
 ```text
-I lOve CODING
+Hello, World!
 ```
 
 **Output**
 ```text
-# l#ve ######
+72 101 108 108 111 44 32 87 111 114 108 100 33
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-Hello World
+TapAcademy
 ```
 
 **Output**
 ```text
-#ello #orld
+84 97 112 65 99 97 100 101 109 121
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:56:59Z
+**Submitted at:** 2026-08-13 12:56:44Z
