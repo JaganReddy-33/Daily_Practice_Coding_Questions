@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
@@ -5,17 +6,9 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         String input = scanner.nextLine();
         
-        boolean[] seen = new boolean[256];
-        StringBuilder sb = new StringBuilder();
+        char[] chars = input.toCharArray();
+        Arrays.sort(chars);
         
-        for (int i = 0; i < input.length(); i++) {
-            char ch = input.charAt(i);
-            if (!seen[ch]) {
-                seen[ch] = true;
-                sb.append(ch);
-            }
-        }
-        
-        System.out.println(sb.toString());
+        System.out.println(new String(chars));
     }
 }

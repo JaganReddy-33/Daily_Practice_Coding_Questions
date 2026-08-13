@@ -1,18 +1,18 @@
-# Remove Duplicate Characters
+# String Sort
 
-**Question ID:** `64b0d4333194660f037d0252`
+**Question ID:** `64b0e2848bb483aa7c0e5d43`
 
 ## Description
 
-Given a lowercase string, remove duplicate characters from it.
+Given a string, sort it in ascending order.
 
 ## Input Format
 
-The input consists of a single line containing a lowercase string, S.
+The input consists of a single line containing a string, S.
 
 ## Output Format
 
-Print the string after removing duplicate characters from the given string.
+Print a single string representing the sorted characters of the given string.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Print the string after removing duplicate characters from the given string.
 
 **Input**
 ```text
-hello
+TAPACADEMY
 ```
 
 **Output**
 ```text
-helo
+AAACDEMPTY
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-programming
+HelloWorld
 ```
 
 **Output**
 ```text
-progamin
+HWdellloor
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:57:46Z
+**Submitted at:** 2026-08-13 12:57:31Z
