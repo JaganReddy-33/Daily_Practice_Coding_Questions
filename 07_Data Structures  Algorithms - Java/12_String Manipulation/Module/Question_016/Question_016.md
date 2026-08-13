@@ -1,18 +1,18 @@
-# Remove Uppercase Characters
+# Remove Special Characters
 
-**Question ID:** `649280107a986ec719099ba7`
+**Question ID:** `64927a712e0c7d2f4545bb93`
 
 ## Description
 
-Remove all uppercase characters from a given string.
+Remove all special characters from a given string.
 
 ## Input Format
 
-The input consists of a single line containing a string that may contain uppercase characters.
+The input consists of a single line containing a string that may contain special characters.
 
 ## Output Format
 
-Output a single line containing the modified string after removing all uppercase characters.
+Output a single line containing the modified string after removing all the special characters.
 
 ## Sample Cases
 
@@ -20,86 +20,28 @@ Output a single line containing the modified string after removing all uppercase
 
 **Input**
 ```text
-TtAaPpAaCcAaDdEeMmYy
+Tap$@Acad123
 ```
 
 **Output**
 ```text
-tapacademy
+TapAcad123
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-PpRrOoGgRrAaMmMmIiNnGg
+[Not captured]
 ```
 
 **Output**
 ```text
-programming
+Programming
 ```
 
-### Sample Case 3
-
-**Input**
-```text
-TtAaPpAaCcAaDdEeMmYy
-```
-
-**Output**
-```text
-tapacademy
-```
-
-### Sample Case 4
-
-**Input**
-```text
-PpRrOoGgRrAaMmMmIiNnGg
-```
-
-**Output**
-```text
-programming
-```
-
-### Sample Case 5
-
-**Input**
-```text
-NoUPPERCASEHERE
-```
-
-**Output**
-```text
-o
-```
-
-### Sample Case 6
-
-**Input**
-```text
-AaBbCcDdEFGHIJKLMNOPQRSTUVWXYZ
-```
-
-**Output**
-```text
-abcd
-```
-
-### Sample Case 7
-
-**Input**
-```text
-AbcDefGhiJklMnoPqrStuVwxYz
-```
-
-**Output**
-```text
-bcefhiklnoqrtuwxz
-```
+_5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:56:14Z
+**Submitted at:** 2026-08-13 12:55:59Z
