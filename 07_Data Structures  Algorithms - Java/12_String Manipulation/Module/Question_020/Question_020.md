@@ -1,10 +1,10 @@
-# Sum of Digits and Concatenate
+# Replace Uppercase Letters
 
-**Question ID:** `64b0cb888bb483aa7c0957f4`
+**Question ID:** `64afe9238bb483aa7cd71fb2`
 
 ## Description
 
-Given a string, calculate the sum of all the digits in the string and concatenate the sum at the end.
+Given a string, replace all uppercase letters with '#' characters.
 
 ## Input Format
 
@@ -12,7 +12,7 @@ The input consists of a single line containing a string, S.
 
 ## Output Format
 
-Print a single string with the sum of digits concatenated at the end.
+Print a single string with all uppercase letters replaced by '#'.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Print a single string with the sum of digits concatenated at the end.
 
 **Input**
 ```text
-1One 2Two 3Three
+I lOve CODING
 ```
 
 **Output**
 ```text
-One Two Three6
+# l#ve ######
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-Hello123World
+Hello World
 ```
 
 **Output**
 ```text
-HelloWorld6
+#ello #orld
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:57:14Z
+**Submitted at:** 2026-08-13 12:56:59Z
