@@ -1,18 +1,18 @@
-# String to ASCII Converter
+# Remove Alphanumeric
 
-**Question ID:** `64906fcb1b7101653bcf7156`
+**Question ID:** `64afe0098bb483aa7cd3713b`
 
 ## Description
 
-Converts a given string to its corresponding ASCII values.
+Given a string, remove all alphanumeric characters and return the modified string.
 
 ## Input Format
 
-The input consists of a single line containing a string.
+The input consists of a single line containing a string, S.
 
 ## Output Format
 
-Output the ASCII values separated by spaces.
+Output a single string after removing all the alphanumeric characters.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Output the ASCII values separated by spaces.
 
 **Input**
 ```text
-Hello, World!
+tap@123#
 ```
 
 **Output**
 ```text
-72 101 108 108 111 44 32 87 111 114 108 100 33
+@#
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-TapAcademy
+H3ll0 W0rld!
 ```
 
 **Output**
 ```text
-84 97 112 65 99 97 100 101 109 121
+!
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-08-13 12:56:44Z
+**Submitted at:** 2026-08-13 12:56:29Z
