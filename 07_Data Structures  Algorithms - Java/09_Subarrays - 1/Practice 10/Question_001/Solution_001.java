@@ -11,13 +11,13 @@ class Main {
             arr[i] = scanner.nextInt();
         }
 
-        printAllKSumSubarrays(arr, n, k, m);
+        printLargestKSubarray(arr, n, k, m);
     }
 
-    public static void printAllKSumSubarrays(int[] arr, int n, int k, int m) {
+    public static void printLargestKSubarray(int[] arr, int n, int k, int m) {
         boolean found = false;
 
-        for(int len=m+1; len<=n; len++) {
+        for(int len=n; len>m; len--) {
             for(int i=0; i<=n-len; i++) {
                 int j = i+len-1;
 
@@ -30,11 +30,10 @@ class Main {
                     for(int z=i; z<=j; z++) {
                         System.out.print(arr[z] + " ");
                     }
-                    System.out.println();
+                    return;
                 }
             }
         }
-
         if(!found) {
             System.out.print("None");
         }
