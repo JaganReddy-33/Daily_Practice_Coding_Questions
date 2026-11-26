@@ -4,43 +4,38 @@ class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        int m = scanner.nextInt();      
+        int k = scanner.nextInt();
+        int m = scanner.nextInt();
         int[] arr = new int[n];
-        for (int i = 0; i < n; i++) {
+        for(int i=0; i<n; i++) {
             arr[i] = scanner.nextInt();
         }
-        
-        printSmallestPrimeSumSubarray(arr, n, m);
+
+        printAllKProductSubarrays(arr, n, k, m);
     }
 
-    public static void printSmallestPrimeSumSubarray(int[] arr, int n, int m) {
+    public static void printAllKProductSubarrays(int[] arr, int n, int k, int m) {
+        boolean found = false;
+        for(int len=m+1; len<=n; len++) {
+            for(int i=0; i<=n-len; i++) {
+                int j = i+len-1;
 
-        for (int len = m + 1; len <= n; len++) {
-            for (int i = 0; i <= n - len; i++) {
-                int j = i + len - 1;
-                
-                long sum = 0;
-                for (int x = i; x <= j; x++) {
-                    sum += arr[x];
+                long prod = 1;
+                for(int x=i; x<=j; x++) {
+                    prod *= arr[x];
                 }
-                
-                if (isPrime(sum)) {
-                    for (int x = i; x <= j; x++) {
-                        System.out.print(arr[x] + " ");
+
+                if(prod == k) {
+                    found = true;
+                    for(int z=i; z<=j; z++) {
+                        System.out.print(arr[z] + " ");
                     }
                     System.out.println();
-                    return;
-                }
+                } 
             }
         }
-        System.out.print("None");
-    }
-
-    public static boolean isPrime(long num) {
-        if (num <= 1) return false;
-        for (long i = 2; i <= Math.sqrt(num); i++) {
-            if (num % i == 0) return false;
+        if(!found) {
+            System.out.print("None");
         }
-        return true;
     }
 }
