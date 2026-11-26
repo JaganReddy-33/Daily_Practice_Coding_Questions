@@ -10,13 +10,12 @@ class Main {
             arr[i] = scanner.nextInt();
         }
         
-        printAllPrimeSumSubarrays(arr, n, m);
+        printLargestPrimeSumSubarray(arr, n, m);
     }
 
-    public static void printAllPrimeSumSubarrays(int[] arr, int n, int m) {
-        boolean found = false;
+    public static void printLargestPrimeSumSubarray(int[] arr, int n, int m) {
 
-        for (int len = m + 1; len <= n; len++) {
+        for (int len = n; len > m; len--) {
             for (int i = 0; i <= n - len; i++) {
                 int j = i + len - 1;
                 
@@ -26,18 +25,15 @@ class Main {
                 }
                 
                 if (isPrime(sum)) {
-                    found = true;
                     for (int x = i; x <= j; x++) {
                         System.out.print(arr[x] + " ");
                     }
                     System.out.println();
+                    return;
                 }
             }
         }
-
-        if (!found) {
-            System.out.print("None");
-        }
+        System.out.print("None");
     }
 
     public static boolean isPrime(long num) {
