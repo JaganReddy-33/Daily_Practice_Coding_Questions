@@ -11,29 +11,30 @@ class Main {
             arr[i] = scanner.nextInt();
         }
 
-        printAllKProductSubarrays(arr, n, k, m);
+        printAllKSumSubarrays(arr, n, k, m);
     }
 
-    public static void printAllKProductSubarrays(int[] arr, int n, int k, int m) {
+    public static void printAllKSumSubarrays(int[] arr, int n, int k, int m) {
         boolean found = false;
+
         for(int len=m+1; len<=n; len++) {
             for(int i=0; i<=n-len; i++) {
                 int j = i+len-1;
 
-                long prod = 1;
+                int sum = 0;
                 for(int x=i; x<=j; x++) {
-                    prod *= arr[x];
+                    sum += arr[x];
                 }
-
-                if(prod == k) {
+                if(sum == k) {
                     found = true;
                     for(int z=i; z<=j; z++) {
                         System.out.print(arr[z] + " ");
                     }
                     System.out.println();
-                } 
+                }
             }
         }
+
         if(!found) {
             System.out.print("None");
         }
