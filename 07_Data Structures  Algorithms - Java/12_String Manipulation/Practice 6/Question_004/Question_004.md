@@ -1,18 +1,18 @@
-# Consecutive Character Occurrences
+# Remove Leading Zeros
 
-**Question ID:** `663c6e267adf49367628c984`
+**Question ID:** `663c6e12bc427c696eda82ea`
 
 ## Description
 
-You are given a string. Your task is to print each character in the string along with its consecutive occurrence count.
+Write a Java program to remove leading zeros from a numeric string.
 
 ## Input Format
 
-The input consists of a single string S (1 ≤ |S| ≤ 1000), where |S| denotes the length of the string.
+The input consists of a single string representing a numeric value with leading zeros.
 
 ## Output Format
 
-Print each character in the string followed by the count of its consecutive occurrences.
+Print the input string with leading zeros removed.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Print each character in the string followed by the count of its consecutive occu
 
 **Input**
 ```text
-aaabbccd
+000123
 ```
 
 **Output**
 ```text
-a3b2c2d1
+123
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-hello
+00001
 ```
 
 **Output**
 ```text
-h1e1l2o1
+1
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-11-29 15:55:48Z
+**Submitted at:** 2026-11-29 16:58:08Z
