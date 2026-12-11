@@ -1,22 +1,18 @@
-# Integers with K Set Bits
+# Find the Count of Numbers with Exactly One Bit Set
 
-**Question ID:** `66fa5f3d8a2444497940ab09`
+**Question ID:** `66d167db41efdf6e725f1f6a`
 
 ## Description
 
-You are given two integers l and r, and an integer k.
-
-Your task is to find the number of integers between l and r (inclusive) that have exactly k set bits in their binary representation.
-
-A set bit is a bit in the binary representation of a number that is 1.
+Given a integer value n, count the numbers in the range of n with exactly one bit set
 
 ## Input Format
 
-The input consists of three integers l, r, and k, where l and r are the range boundaries and k is the number of set bits.
+- An integer n (0 ≤ n ≤ 10^9).
 
 ## Output Format
 
-Print the number of integers between l and r that have exactly k set bits.
+- An integer value giving the count of numbers till n with exactly one bit set.
 
 ## Sample Cases
 
@@ -24,19 +20,7 @@ Print the number of integers between l and r that have exactly k set bits.
 
 **Input**
 ```text
-1 10 2
-```
-
-**Output**
-```text
-5
-```
-
-### Sample Case 2
-
-**Input**
-```text
-5 15 3
+10
 ```
 
 **Output**
@@ -48,4 +32,4 @@ _5 sample case(s) omitted because the captured values were empty or looked like 
 
 ---
 
-**Submitted at:** 2026-12-11 16:27:52Z
+**Submitted at:** 2026-12-11 16:27:38Z
