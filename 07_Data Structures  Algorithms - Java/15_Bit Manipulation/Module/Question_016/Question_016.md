@@ -1,18 +1,20 @@
-# Largest K-Bit Number
+# Number of Flips
 
-**Question ID:** `66d16f0441efdf6e72904ebe`
+**Question ID:** `66d16eee41efdf6e728f4359`
 
 ## Description
 
-The largest number with exactly k bits set to 1 is formed by placing all the 1s in the highest possible bit positions. In binary, this means taking the highest k bits of the number and setting them to 1, while all lower bits are set to 0.
+Determine the number of bits that need to be flipped to convert integer a to integer b.
 
 ## Input Format
 
-An integer k (0 ≤ k ≤ 30).
+First line contains an integer which represents a.
+
+Second line contains an integer which represents b.
 
 ## Output Format
 
-The largest number with k bits set to 1.
+The number of bits that need to be flipped.
 
 ## Sample Cases
 
@@ -20,12 +22,13 @@ The largest number with k bits set to 1.
 
 **Input**
 ```text
-3
+29
+15
 ```
 
 **Output**
 ```text
-7
+2
 ```
 
 ### Sample Case 2
@@ -33,15 +36,16 @@ The largest number with k bits set to 1.
 **Input**
 ```text
 1
+4
 ```
 
 **Output**
 ```text
-1
+2
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-11 16:27:11Z
+**Submitted at:** 2026-12-11 12:06:37Z
