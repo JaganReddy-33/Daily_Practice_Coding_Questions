@@ -1,20 +1,20 @@
-# Number of Flips
+# Maximum XOR in Array
 
-**Question ID:** `66d16eee41efdf6e728f4359`
+**Question ID:** `66fa5b2c8a2444497937f17b`
 
 ## Description
 
-Determine the number of bits that need to be flipped to convert integer a to integer b.
+Given an integer array, find the maximum XOR of two distinct numbers in the array. XOR is a bitwise operation that results in 1 for each pair of differing bits and 0 for each pair of the same bits. Your task is to maximize the XOR value from any two numbers in the array.
 
 ## Input Format
 
-First line contains an integer which represents a.
+The first line contains an integer n, representing the size of the array.
 
-Second line contains an integer which represents b.
+The second line contains n integers representing the elements of the array.
 
 ## Output Format
 
-The number of bits that need to be flipped.
+Print the maximum XOR value that can be obtained from any two numbers in the array.
 
 ## Sample Cases
 
@@ -22,30 +22,30 @@ The number of bits that need to be flipped.
 
 **Input**
 ```text
-29
-15
+6
+3 10 5 25 2 8
 ```
 
 **Output**
 ```text
-2
+28
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-1
 4
+1 2 3 4
 ```
 
 **Output**
 ```text
-2
+7
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-11 12:06:37Z
+**Submitted at:** 2026-12-11 12:20:04Z
