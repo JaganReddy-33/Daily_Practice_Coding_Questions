@@ -1,18 +1,20 @@
-# Factorial Calculation
+# Nth Fibonacci
 
-**Question ID:** `66d1b3442c9ea919d43fb2b1`
+**Question ID:** `66cdca6cfced915901e764af`
 
 ## Description
 
-Write a recursive function that calculates the factorial of a non-negative integer n. The factorial of a number is the product of all positive integers less than or equal to n.
+Write a Java program that takes an integer n as input and prints the nth Fibonacci number.
+
+The Fibonacci sequence is defined as follows: The 1st Fibonacci number is 1, the 2nd Fibonacci number is 1, and for any n > 2, the nth Fibonacci number is the sum of the previous two Fibonacci numbers.
 
 ## Input Format
 
-A single integer n.
+The input contains a single integer n, representing the position in the Fibonacci sequence.
 
 ## Output Format
 
-A single integer representing the factorial of n.
+Print the nth Fibonacci number.
 
 ## Sample Cases
 
@@ -20,19 +22,19 @@ A single integer representing the factorial of n.
 
 **Input**
 ```text
-5
+6
 ```
 
 **Output**
 ```text
-120
+8
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-0
+2
 ```
 
 **Output**
@@ -44,4 +46,4 @@ _5 sample case(s) omitted because the captured values were empty or looked like 
 
 ---
 
-**Submitted at:** 2026-12-11 16:28:11Z
+**Submitted at:** 2026-12-11 12:06:52Z
