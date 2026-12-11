@@ -1,21 +1,21 @@
-import java.util.Scanner;
+import java.util.*;
 
 class Main {
-    public static int countNumbersWithOneBitSet(long n) {
+    public static int countNumbersWithKBits(int n, int k) {
         int count = 0;
-        long powerOfTwo = 1; 
-
-        while (powerOfTwo <= n) {
-            count++;
-            powerOfTwo <<= 1; 
+        for (int i = 1; i <= n; i++) {
+            if (Integer.bitCount(i) == k) {
+                count++;
+            }
         }
-
         return count;
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        long n = scanner.nextLong();
-        System.out.println(countNumbersWithOneBitSet(n));
+        int n = scanner.nextInt();
+        int k = scanner.nextInt();
+
+        System.out.println(countNumbersWithKBits(n, k));
     }
 }
