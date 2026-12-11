@@ -1,20 +1,18 @@
-# Count Numbers with K Bits
+# Largest K-Bit Number
 
-**Question ID:** `66d165a941efdf6e72552316`
+**Question ID:** `66d16f0441efdf6e72904ebe`
 
 ## Description
 
-Count the number of integers between 1 and n that have exactly k bits set to 1 in their binary representation. For example, if n = 10 and k = 2, you need to count how many numbers between 1 and 10 have exactly 2 bits set to 1.
+The largest number with exactly k bits set to 1 is formed by placing all the 1s in the highest possible bit positions. In binary, this means taking the highest k bits of the number and setting them to 1, while all lower bits are set to 0.
 
 ## Input Format
 
-First line contains an integer n.
-
-Second line contains an integer k.
+An integer k (0 ≤ k ≤ 30).
 
 ## Output Format
 
-The count of numbers with exactly k bits set.
+The largest number with k bits set to 1.
 
 ## Sample Cases
 
@@ -22,17 +20,28 @@ The count of numbers with exactly k bits set.
 
 **Input**
 ```text
-10
-2
+3
 ```
 
 **Output**
 ```text
-5
+7
 ```
 
-_6 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
+### Sample Case 2
+
+**Input**
+```text
+1
+```
+
+**Output**
+```text
+1
+```
+
+_5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-11 16:27:25Z
+**Submitted at:** 2026-12-11 16:27:11Z
