@@ -1,20 +1,23 @@
 import java.util.Scanner;
 
 class Main {
-    public static int gcd(int a, int b) {
-        if (b == 0) {
-            return a;
+    public static long sumArray(int[] arr, int index) {
+        if (index == arr.length) {
+            return 0L;
         }
 
-        return gcd(b, a % b);
+        return arr[index] + sumArray(arr, index + 1);
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        int a = scanner.nextInt();
-        int b = scanner.nextInt();
+        int n = scanner.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = scanner.nextInt();
+        }
 
-        System.out.println(gcd(a, b));
+        System.out.println(sumArray(arr, 0));
     }
 }

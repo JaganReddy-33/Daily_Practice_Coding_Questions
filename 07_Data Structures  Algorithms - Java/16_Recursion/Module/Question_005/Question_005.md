@@ -1,18 +1,18 @@
-# Greatest Common Divisor
+# Sum of Array
 
-**Question ID:** `66d1b2c12c9ea919d43d7615`
+**Question ID:** `66d1b32824bee107581b1003`
 
 ## Description
 
-Write a recursive function to find the Greatest Common Divisor (GCD) of two positive integers a and b. The GCD of two numbers is the largest number that divides both of them without leaving a remainder.
+Write a recursive function that calculates the sum of all elements in an array.
 
 ## Input Format
 
-Two positive integers a and b.
+An integer n, the size of the array. An array of n integers.
 
 ## Output Format
 
-A single integer representing the GCD of a and b.
+A single integer representing the sum of the array elements.
 
 ## Sample Cases
 
@@ -20,28 +20,30 @@ A single integer representing the GCD of a and b.
 
 **Input**
 ```text
-54 24
+4
+1 2 3 4
 ```
 
 **Output**
 ```text
-6
+10
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-17 31
+3
+-1 0 1
 ```
 
 **Output**
 ```text
-1
+0
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-12 16:29:06Z
+**Submitted at:** 2026-12-12 16:28:52Z
