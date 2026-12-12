@@ -1,18 +1,20 @@
-# Sum of Subsets
+# Sum of Digits
 
-**Question ID:** `66d1b3fc24bee107581e70c0`
+**Question ID:** `66d1b27c24bee10758188a33`
 
 ## Description
 
-Write a recursive function to find all subsets of a given set that sum up to a target value x.
+Write a function that calculates the sum of digits of a given non-negative integer n.
+
+For example, if n = 123, the sum of digits is 1 + 2 + 3 = 6.
 
 ## Input Format
 
-An integer n, the size of the set. An array of n integers. An integer x, the target sum.
+A single non-negative integer n.
 
 ## Output Format
 
-Print each subset on a new line.
+A single integer representing the sum of the digits of n.
 
 ## Sample Cases
 
@@ -20,33 +22,28 @@ Print each subset on a new line.
 
 **Input**
 ```text
-4
-1 2 3 4
-5
+123
 ```
 
 **Output**
 ```text
-1 4
-2 3
+6
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-3
-5 10 15
-10
+98765
 ```
 
 **Output**
 ```text
-10
+35
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-12 16:28:38Z
+**Submitted at:** 2026-12-12 16:28:25Z
