@@ -1,18 +1,18 @@
-# Reverse String
+# Greatest Common Divisor
 
-**Question ID:** `66d1b2a824bee1075819119f`
+**Question ID:** `66d1b2c12c9ea919d43d7615`
 
 ## Description
 
-Write a program to reverse the given string s
+Write a recursive function to find the Greatest Common Divisor (GCD) of two positive integers a and b. The GCD of two numbers is the largest number that divides both of them without leaving a remainder.
 
 ## Input Format
 
-The input consists of a single line containing a string.
+Two positive integers a and b.
 
 ## Output Format
 
-Output the reversed string.
+A single integer representing the GCD of a and b.
 
 ## Sample Cases
 
@@ -20,28 +20,28 @@ Output the reversed string.
 
 **Input**
 ```text
-hello
+54 24
 ```
 
 **Output**
 ```text
-olleh
+6
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-recursion
+17 31
 ```
 
 **Output**
 ```text
-noisrucer
+1
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-13 17:29:20Z
+**Submitted at:** 2026-12-12 16:29:06Z

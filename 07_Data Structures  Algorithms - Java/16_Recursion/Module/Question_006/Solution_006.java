@@ -1,17 +1,20 @@
 import java.util.Scanner;
 
 class Main {
-    public static String reverseString(String s) {
-        if (s.length() <= 1) {
-            return s;
+    public static int gcd(int a, int b) {
+        if (b == 0) {
+            return a;
         }
-        return reverseString(s.substring(1)) + s.charAt(0);
+
+        return gcd(b, a % b);
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        String s = scanner.nextLine();
-        
-        System.out.println(reverseString(s));
+
+        int a = scanner.nextInt();
+        int b = scanner.nextInt();
+
+        System.out.println(gcd(a, b));
     }
 }
