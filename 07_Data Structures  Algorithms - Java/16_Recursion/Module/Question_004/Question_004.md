@@ -1,18 +1,18 @@
-# Sum of Array
+# Sum of Subsets
 
-**Question ID:** `66d1b32824bee107581b1003`
+**Question ID:** `66d1b3fc24bee107581e70c0`
 
 ## Description
 
-Write a recursive function that calculates the sum of all elements in an array.
+Write a recursive function to find all subsets of a given set that sum up to a target value x.
 
 ## Input Format
 
-An integer n, the size of the array. An array of n integers.
+An integer n, the size of the set. An array of n integers. An integer x, the target sum.
 
 ## Output Format
 
-A single integer representing the sum of the array elements.
+Print each subset on a new line.
 
 ## Sample Cases
 
@@ -22,11 +22,13 @@ A single integer representing the sum of the array elements.
 ```text
 4
 1 2 3 4
+5
 ```
 
 **Output**
 ```text
-10
+1 4
+2 3
 ```
 
 ### Sample Case 2
@@ -34,16 +36,17 @@ A single integer representing the sum of the array elements.
 **Input**
 ```text
 3
--1 0 1
+5 10 15
+10
 ```
 
 **Output**
 ```text
-0
+10
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-12 16:28:52Z
+**Submitted at:** 2026-12-12 16:28:38Z
