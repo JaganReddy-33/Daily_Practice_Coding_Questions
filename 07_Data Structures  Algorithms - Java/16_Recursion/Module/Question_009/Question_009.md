@@ -1,18 +1,18 @@
-# Count Vowels
+# Find Minimum
 
-**Question ID:** `66d1b39a2c9ea919d441162d`
+**Question ID:** `66d1b3b2013e2b9dc350512b`
 
 ## Description
 
-Write a recursive function that counts the number of vowels in a given string s. The vowels are a, e, i, o, u.
+Write a recursive function to find the minimum value in an array of integers.
 
 ## Input Format
 
-A single string s.
+An integer n, the size of the array. An array of n integers.
 
 ## Output Format
 
-A single integer representing the number of vowels in s.
+A single integer representing the minimum value in the array.
 
 ## Sample Cases
 
@@ -20,19 +20,21 @@ A single integer representing the number of vowels in s.
 
 **Input**
 ```text
-hello
+5
+3 1 4 1 5
 ```
 
 **Output**
 ```text
-2
+1
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-programming
+4
+7 8 3 5
 ```
 
 **Output**
@@ -44,4 +46,4 @@ _5 sample case(s) omitted because the captured values were empty or looked like 
 
 ---
 
-**Submitted at:** 2026-12-14 16:08:01Z
+**Submitted at:** 2026-12-13 17:29:47Z

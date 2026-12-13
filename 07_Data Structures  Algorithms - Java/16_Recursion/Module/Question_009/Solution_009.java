@@ -1,25 +1,25 @@
 import java.util.Scanner;
 
 class Main {
-    
-    private static boolean isVowel(char ch) {
-        return ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u';
-    }
+    public static int findMin(int[] arr, int index) {
 
-    public static int countVowels(String s, int index) {
-
-        if (index == s.length()) {
-            return 0;
+        if (index == arr.length - 1) {
+            return arr[index];
         }
 
-        int current = isVowel(s.charAt(index)) ? 1 : 0;
-        return current + countVowels(s, index + 1);
+        int minOfRest = findMin(arr, index + 1);
+
+        return Math.min(arr[index], minOfRest);
     }
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        String s = scanner.nextLine();
-        
-        System.out.println(countVowels(s, 0));
+        Scanner scanner = new Scanner(System.in);       
+        int n = scanner.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = scanner.nextInt();
+        }
+
+        System.out.println(findMin(arr, 0));
     }
 }
