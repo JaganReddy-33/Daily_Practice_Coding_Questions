@@ -1,25 +1,23 @@
 import java.util.Scanner;
 
 class Main {
-    public static int findMin(int[] arr, int index) {
+    private static boolean isPalindrome(String s, int left, int right) {
 
-        if (index == arr.length - 1) {
-            return arr[index];
+        if (left >= right) {
+            return true;
         }
 
-        int minOfRest = findMin(arr, index + 1);
+        if (s.charAt(left) != s.charAt(right)) {
+            return false;
+        }
 
-        return Math.min(arr[index], minOfRest);
+        return isPalindrome(s, left + 1, right - 1);
     }
 
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);       
-        int n = scanner.nextInt();
-        int[] arr = new int[n];
-        for (int i = 0; i < n; i++) {
-            arr[i] = scanner.nextInt();
-        }
-
-        System.out.println(findMin(arr, 0));
+        Scanner scanner = new Scanner(System.in);
+        String s = scanner.nextLine();
+        
+        System.out.println(isPalindrome(s, 0, s.length() - 1));
     }
 }
