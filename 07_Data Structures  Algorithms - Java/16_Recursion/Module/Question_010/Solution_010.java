@@ -1,27 +1,25 @@
 import java.util.Scanner;
 
 class Main {
-    public static long power(long base, long exp) {
+    
+    private static boolean isVowel(char ch) {
+        return ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u';
+    }
 
-        if (exp == 0) {
-            return 1L;
+    public static int countVowels(String s, int index) {
+
+        if (index == s.length()) {
+            return 0;
         }
 
-        long half = power(base, exp / 2);
-        long result = half * half;
-
-        if (exp % 2 != 0) {
-            result *= base;
-        }
-        return result;
+        int current = isVowel(s.charAt(index)) ? 1 : 0;
+        return current + countVowels(s, index + 1);
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        String s = scanner.nextLine();
         
-        long base = scanner.nextLong();
-        long exp = scanner.nextLong();
-
-        System.out.println(power(base, exp));
+        System.out.println(countVowels(s, 0));
     }
 }

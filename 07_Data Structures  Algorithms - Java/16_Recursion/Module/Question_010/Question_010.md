@@ -1,18 +1,18 @@
-# Power Calculation
+# Count Vowels
 
-**Question ID:** `66d1b29124bee1075818d426`
+**Question ID:** `66d1b39a2c9ea919d441162d`
 
 ## Description
 
-Write a function that takes two integers, base n and exponent m, and calculates n raised to the power of m using recursive function.
+Write a recursive function that counts the number of vowels in a given string s. The vowels are a, e, i, o, u.
 
 ## Input Format
 
-A non-negative integer n and non -negative integer value m.
+A single string s.
 
 ## Output Format
 
-A single integer representing the power of n and m.
+A single integer representing the number of vowels in s.
 
 ## Sample Cases
 
@@ -20,40 +20,28 @@ A single integer representing the power of n and m.
 
 **Input**
 ```text
-2 3
+hello
 ```
 
 **Output**
 ```text
-8
+2
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-5 0
+programming
 ```
 
 **Output**
 ```text
-1
-```
-
-### Sample Case 3
-
-**Input**
-```text
-2 31
-```
-
-**Output**
-```text
-2147483648
+3
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-14 16:09:15Z
+**Submitted at:** 2026-12-14 16:08:01Z
