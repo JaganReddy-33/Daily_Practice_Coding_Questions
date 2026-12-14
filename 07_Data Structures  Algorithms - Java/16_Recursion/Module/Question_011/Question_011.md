@@ -1,18 +1,18 @@
-# Count Subsets
+# Power Calculation
 
-**Question ID:** `66d1b3702c9ea919d44071d9`
+**Question ID:** `66d1b29124bee1075818d426`
 
 ## Description
 
-Write a recursive function that counts the number of subsets of a given array whose sum is equal to a target value T.
+Write a function that takes two integers, base n and exponent m, and calculates n raised to the power of m using recursive function.
 
 ## Input Format
 
-An integer n, the size of the array. An array of n integers. An integer T, the target sum.
+A non-negative integer n and non -negative integer value m.
 
 ## Output Format
 
-A single integer representing the number of subsets whose sum equals T.
+A single integer representing the power of n and m.
 
 ## Sample Cases
 
@@ -20,32 +20,40 @@ A single integer representing the number of subsets whose sum equals T.
 
 **Input**
 ```text
-4
-1 2 3 4
-5
+2 3
 ```
 
 **Output**
 ```text
-2
+8
 ```
 
 ### Sample Case 2
 
 **Input**
 ```text
-3
--1 0 1
-0
+5 0
 ```
 
 **Output**
 ```text
-3
+1
+```
+
+### Sample Case 3
+
+**Input**
+```text
+2 31
+```
+
+**Output**
+```text
+2147483648
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-14 16:22:28Z
+**Submitted at:** 2026-12-14 16:09:15Z
