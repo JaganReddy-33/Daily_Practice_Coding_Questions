@@ -4,43 +4,26 @@ class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        int[] height = new int[n];
+        int[] nums = new int[n];
         for (int i = 0; i < n; i++) {
-            height[i] = scanner.nextInt();
+            nums[i] = scanner.nextInt();
         }
-        
-        System.out.println(trap(height));
+        System.out.println(findMin(nums));
     }
 
-    public static int trap(int[] height) {
-        if (height == null || height.length < 3) {
-            return 0;
-        }
-
+    public static int findMin(int[] nums) {
         int left = 0;
-        int right = height.length - 1;
-        int leftMax = 0;
-        int rightMax = 0;
-        int trappedWater = 0;
+        int right = nums.length-1;
 
-        while (left < right) {
-            if (height[left] < height[right]) {
-                if (height[left] >= leftMax) {
-                    leftMax = height[left];
-                } else {
-                    trappedWater += leftMax - height[left];
-                }
-                left++;
+        while(left < right) {
+            int mid = left + (right-left)/2;
+
+            if(nums[mid] > nums[right]) {
+                left = mid+1;
             } else {
-                if (height[right] >= rightMax) {
-                    rightMax = height[right];
-                } else {
-                    trappedWater += rightMax - height[right];
-                }
-                right--;
+                right = mid;
             }
         }
-
-        return trappedWater;
+        return nums[left];
     }
 }
