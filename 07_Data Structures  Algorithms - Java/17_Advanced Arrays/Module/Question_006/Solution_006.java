@@ -1,25 +1,29 @@
 import java.util.*;
 
 class Main {
-    public static void rotateArray(int[] arr, int k) {
-        int n = arr.length;
-        k = k % n;
-        if (k < 0) {
-            k += n;
-        }
-        reverse(arr, 0, n - 1);
-        reverse(arr, 0, k - 1);
-        reverse(arr, k, n - 1);
-    }
+    public static List<Integer> countDistinctInWindows(int[] arr, int k) {
+        List<Integer> result = new ArrayList<>();
+        Map<Integer, Integer> freq = new HashMap<>();
 
-    private static void reverse(int[] arr, int left, int right) {
-        while (left < right) {
-            int temp = arr[left];
-            arr[left] = arr[right];
-            arr[right] = temp;
-            left++;
-            right--;
+        for (int i = 0; i < arr.length; i++) {
+            freq.put(arr[i], freq.getOrDefault(arr[i], 0) + 1);
+
+            if (i >= k) {
+                int outVal = arr[i - k];
+                int count = freq.get(outVal);
+                if (count == 1) {
+                    freq.remove(outVal);
+                } else {
+                    freq.put(outVal, count - 1);
+                }
+            }
+
+            if (i >= k - 1) {
+                result.add(freq.size());
+            }
         }
+
+        return result;
     }
 
     public static void main(String[] args) {
@@ -31,10 +35,9 @@ class Main {
             arr[i] = scanner.nextInt();
         }
 
-        rotateArray(arr, k);
-
-        for (int i = 0; i < n; i++) {
-            System.out.print(arr[i]+" ");
+        List<Integer> counts = countDistinctInWindows(arr, k);
+        for (int i = 0; i < counts.size(); i++) {
+            System.out.print(counts.get(i)+" ");
         }
         System.out.println();
     }
