@@ -1,69 +1,39 @@
-# Subarray Product Less Than K
+# Minimum Size Subarray Sum
 
-**Question ID:** `67188588a469776a0037b0e8`
+**Question ID:** `6718852a82d2845ec857e778`
 
 ## Description
 
-Given an array of integers and an integer k, find the number of contiguous subarrays where the product of all the elements in the subarray is less than k.
+Given an array of positive integers and a positive integer s, find the minimal length of a contiguous subarray of which the sum is at least s. If there isn't one, return 0 instead.
 
 ## Input Format
 
-The first line contains two integers n (1 ≤ n ≤ 10^5) and k (1 ≤ k ≤ 10^9). The second line contains n integers, representing the elements of the array.
+The first line contains two integers n (1 ≤ n ≤ 10^5) and s (1 ≤ s ≤ 10^9). The second line contains n integers, representing the elements of the array.
 
 ## Output Format
 
-Print a single integer, the count of subarrays.
+Print a single integer, the minimal length of the subarray.
 
 Explanation: Consider the first sample input:
 
-5 100
-10 5 2 6 8
+5 11
+1 2 3 4 5
 
-Here, n = 5, k = 100, and the array is [10, 5, 2, 6, 8].
+Here, n = 5, s = 11, and the array is [1, 2, 3, 4, 5].
 
-Analyzing the array for contiguous subarrays with a product less than 100:
+Analyzing the array for contiguous subarrays:
 
-- Subarrays starting at index 0:
+- Subarray [1, 2, 3, 4] has a sum of 10, which is less than 11.
 
-- [10] → Product = 10 < 100 → Valid
+- Subarray [2, 3, 4, 5] has a sum of 14, which is greater than or equal to 11, and its length is 4.
 
-- [10, 5] → Product = 50 < 100 → Valid
+- Subarray [3, 4, 5] has a sum of 12, which is greater than or equal to 11, and its length is 3.
 
-- [10, 5, 2] → Product = 100 ≮ 100 → Invalid
+- Subarray [4, 5] has a sum of 9, which is less than 11.
 
-- [10, 5, 2, 6] → Product = 600 ≮ 100 → Invalid
+- Subarray [5] has a sum of 5, which is less than 11.
 
-- [10, 5, 2, 6, 8] → Product = 4800 ≮ 100 → Invalid
-
-- Subarrays starting at index 1:
-
-- [5] → Product = 5 < 100 → Valid
-
-- [5, 2] → Product = 10 < 100 → Valid
-
-- [5, 2, 6] → Product = 60 < 100 → Valid
-
-- [5, 2, 6, 8] → Product = 480 ≮ 100 → Invalid
-
-- Subarrays starting at index 2:
-
-- [2] → Product = 2 < 100 → Valid
-
-- [2, 6] → Product = 12 < 100 → Valid
-
-- [2, 6, 8] → Product = 96 < 100 → Valid
-
-- Subarrays starting at index 3:
-
-- [6] → Product = 6 < 100 → Valid
-
-- [6, 8] → Product = 48 < 100 → Valid
-
-- Subarrays starting at index 4:
-
-- [8] → Product = 8 < 100 → Valid
-
-Total valid subarrays: 11
+The minimal length of a subarray with a sum of at least 11 is 3 ([3, 4, 5]).
 
 ## Sample Cases
 
@@ -71,17 +41,17 @@ Total valid subarrays: 11
 
 **Input**
 ```text
-5 100
-10 5 2 6 8
+5 11
+1 2 3 4 5
 ```
 
 **Output**
 ```text
-11
+3
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-19 11:55:43Z
+**Submitted at:** 2026-12-18 12:09:29Z

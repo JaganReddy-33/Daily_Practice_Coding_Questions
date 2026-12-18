@@ -1,36 +1,32 @@
 import java.util.*;
 
 class Main {
-    public static int numSubarrayProductLessThanK(int[] nums, long k) {
-        if (k <= 1) {
-            return 0;
-        }
-
+    public static int minSubArrayLen(int target, int[] nums) {
         int left = 0;
-        long product = 1;
-        int count = 0;
+        long sum = 0;
+        int minLen = Integer.MAX_VALUE;
 
         for (int right = 0; right < nums.length; right++) {
-            product *= nums[right];
-            while (product >= k) {
-                product /= nums[left];
+            sum += nums[right];
+            while (sum >= target) {
+                minLen = Math.min(minLen, right - left + 1);
+                sum -= nums[left];
                 left++;
             }
-            count += right - left + 1;
         }
 
-        return count;
+        return minLen == Integer.MAX_VALUE ? 0 : minLen;
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        long k = scanner.nextLong();
-        int[] nums = new int[n];
+        int s = scanner.nextInt();
+        int[] arr = new int[n];
         for (int i = 0; i < n; i++) {
-            nums[i] = scanner.nextInt();
+            arr[i] = scanner.nextInt();
         }
 
-        System.out.println(numSubarrayProductLessThanK(nums, k));
+        System.out.println(minSubArrayLen(s, arr));
     }
 }
