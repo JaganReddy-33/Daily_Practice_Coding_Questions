@@ -1,31 +1,39 @@
-# Maximize Sum of Array After K Negations
+# Maximum Sum of Non-Adjacent Elements
 
-**Question ID:** `67188708a469776a004011fe`
+**Question ID:** `671883b9a469776a002dcf15`
 
 ## Description
 
-Given an array of integers, you can perform at most k negations of the elements in the array. Write a function to maximize the sum of the array after performing the negations.
+Given an array of integers, find the maximum sum of non-adjacent elements. The elements of the array can be 0 or negative.
 
 ## Input Format
 
-The first line contains two integers n and k (1 ≤ n ≤ 10^5, 0 ≤ k ≤ 10^9). The second line contains n integers, representing the elements of the array.
+The first line contains an integer n (1 ≤ n ≤ 10^5), the number of elements in the array. The second line contains n integers, representing the elements of the array.
 
 ## Output Format
 
-Print a single integer, the maximum possible sum.
+Print a single integer, the maximum sum of non-adjacent elements.
 
-Explanation: Consider the first sample input:
+Explanation
 
-4 1
-4 2 3 -1
+Consider the first sample input:
 
-Here, n = 4, k = 1, and the array is [4, 2, 3, -1].
+6
+3 2 5 10 7
 
-Possible negation operations:
+Here, n = 6, and the array is [3, 2, 5, 10, 7].
 
-- Negate -1 to become 1, resulting in the array [4, 2, 3, 1]. The sum is 4 + 2 + 3 + 1 = 10.
+Analyzing the array for non-adjacent elements:
 
-Since only one negation is allowed (k = 1), the maximum possible sum is 10.
+- Selecting elements 3, 5, and 7 gives a sum of 15.
+
+- Selecting elements 3 and 10 gives a sum of 13.
+
+- Selecting elements 2 and 10 gives a sum of 12.
+
+- Selecting elements 2, 10, and 7 is invalid since 2 and 10 are adjacent.
+
+The maximum sum of non-adjacent elements is 15.
 
 ## Sample Cases
 
@@ -33,17 +41,17 @@ Since only one negation is allowed (k = 1), the maximum possible sum is 10.
 
 **Input**
 ```text
-4 1
-4 2 3 -1
+5
+3 2 5 10 7
 ```
 
 **Output**
 ```text
-10
+15
 ```
 
 _5 sample case(s) omitted because the captured values were empty or looked like links/encoded data._
 
 ---
 
-**Submitted at:** 2026-12-19 11:59:11Z
+**Submitted at:** 2026-12-19 11:55:57Z

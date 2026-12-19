@@ -1,39 +1,28 @@
 import java.util.*;
 
 class Main {
-    public static long largestSumAfterKNegations(int[] nums, int k) {
-        Arrays.sort(nums);
-        int i = 0;
-
-        while (i < nums.length && k > 0 && nums[i] < 0) {
-            nums[i] = -nums[i];
-            i++;
-            k--;
+    public static int maxNonAdjacentSum(int[] arr) {
+        if (arr.length == 0) {
+            return 0;
         }
-
-        long sum = 0;
-        int minAbs = Integer.MAX_VALUE;
-        for (int num : nums) {
-            sum += num;
-            minAbs = Math.min(minAbs, Math.abs(num));
+        int prev2 = 0;
+        int prev1 = 0;
+        for (int num : arr) {
+            int current = Math.max(prev1, prev2 + num);
+            prev2 = prev1;
+            prev1 = current;
         }
-
-        if (k % 2 == 1) {
-            sum -= 2L * minAbs;
-        }
-
-        return sum;
+        return prev1;
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        int k = scanner.nextInt();
-        int[] nums = new int[n];
+        int[] arr = new int[n];
         for (int i = 0; i < n; i++) {
-            nums[i] = scanner.nextInt();
+            arr[i] = scanner.nextInt();
         }
-
-        System.out.println(largestSumAfterKNegations(nums, k));
+        
+        System.out.println(maxNonAdjacentSum(arr));
     }
 }
