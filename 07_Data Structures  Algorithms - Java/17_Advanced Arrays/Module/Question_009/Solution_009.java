@@ -1,28 +1,36 @@
 import java.util.*;
 
 class Main {
-    public static int maxNonAdjacentSum(int[] arr) {
-        if (arr.length == 0) {
+    public static int numSubarrayProductLessThanK(int[] nums, long k) {
+        if (k <= 1) {
             return 0;
         }
-        int prev2 = 0;
-        int prev1 = 0;
-        for (int num : arr) {
-            int current = Math.max(prev1, prev2 + num);
-            prev2 = prev1;
-            prev1 = current;
+
+        int left = 0;
+        long product = 1;
+        int count = 0;
+
+        for (int right = 0; right < nums.length; right++) {
+            product *= nums[right];
+            while (product >= k) {
+                product /= nums[left];
+                left++;
+            }
+            count += right - left + 1;
         }
-        return prev1;
+
+        return count;
     }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
-        int[] arr = new int[n];
+        long k = scanner.nextLong();
+        int[] nums = new int[n];
         for (int i = 0; i < n; i++) {
-            arr[i] = scanner.nextInt();
+            nums[i] = scanner.nextInt();
         }
-        
-        System.out.println(maxNonAdjacentSum(arr));
+
+        System.out.println(numSubarrayProductLessThanK(nums, k));
     }
 }
