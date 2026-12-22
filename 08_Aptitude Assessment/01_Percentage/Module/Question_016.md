@@ -1,26 +1,26 @@
-# Price Change Calculation
+# Future Population Projection
 
-**Question ID:** `66449964bc427c696e710b45`
+**Question ID:** `6644994abc427c696e70e3be`
 
-**Question ID:** `66449964bc427c696e710b45`
+**Question ID:** `6644994abc427c696e70e3be`
 
 > ✅ Solved
 
 ## Question
 
-The price of an apple is first increased by 10% and then decreased by 10%. What is the change in the price of the apple?
+The population of a city is 50,000 at present. It increases at the rate of 10% per annum. What will be its population 3 years from now?
 
 ## Answer choices
 
-- ⬜ **A.** a. 1.11%
-- ⬜ **B.** b. 3.5%
-- ⬜ **C.** c. 5%
-- ✅ **D. d. 1%** — Correct answer
+- ⬜ **A.** a. 67,250
+- ⬜ **B.** b. 65,550
+- ⬜ **C.** c. 60,500
+- ✅ **D. d. 66,550** — Correct answer
 
 ## Submission
 
-- **Correct answer:** d. 1%
-- **Submitted at:** 2026-12-22T15:05:04.525Z
+- **Correct answer:** d. 66,550
+- **Submitted at:** 2026-12-22T15:04:19.987Z
 - **Correct submission:** True
 
 ## Explanation
