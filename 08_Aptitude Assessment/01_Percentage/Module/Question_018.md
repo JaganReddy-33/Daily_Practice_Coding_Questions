@@ -1,26 +1,26 @@
-# Price Comparison
+# Election Vote Calculation
 
-**Question ID:** `6644999cbc427c696e7137b1`
+**Question ID:** `6644997bbc427c696e710be0`
 
-**Question ID:** `6644999cbc427c696e7137b1`
+**Question ID:** `6644997bbc427c696e710be0`
 
 > ✅ Solved
 
 ## Question
 
-If the price of milk is 15% more than that of water, then the price of water is how much percent less than that of milk?
+In an election contested by 2 candidates, one candidate got 40% of the total votes and yet lost by 1000 votes. What is the total number of votes casted in the election?
 
 ## Answer choices
 
-- ⬜ **A.** a. 5%
-- ⬜ **B.** b. 7.50%
-- ✅ **C. c. 13.04%** — Correct answer
-- ⬜ **D.** d. 10.50%
+- ⬜ **A.** a. 10000
+- ⬜ **B.** b. 6000
+- ⬜ **C.** c. 8000
+- ✅ **D. d. 5000** — Correct answer
 
 ## Submission
 
-- **Correct answer:** c. 13.04%
-- **Submitted at:** 2026-12-22T15:05:33.079Z
+- **Correct answer:** d. 5000
+- **Submitted at:** 2026-12-22T15:05:19.721Z
 - **Correct submission:** True
 
 ## Explanation
