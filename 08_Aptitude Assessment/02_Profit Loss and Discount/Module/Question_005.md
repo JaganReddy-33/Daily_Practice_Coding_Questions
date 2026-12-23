@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664721e07adf4936768d5558`
+**Question ID:** `664721c67adf4936768d52a1`
 
-**Question ID:** `664721e07adf4936768d5558`
+**Question ID:** `664721c67adf4936768d52a1`
 
 > ✅ Solved
 
 ## Question
 
-Two bicycles were sold for Rs. 3990 each, gaining 5% on one and losing 5% on the other. What is the gain or loss percent on the whole transaction?
+If the selling price of 40 articles is equal to the cost price of 50 articles, what is the loss or gain percent?
 
 ## Answer choices
 
-- ⬜ **A.** Neither gain nor loss
-- ⬜ **B.** 2.5% gain
-- ⬜ **C.** 2.5% loss
-- ✅ **D. 0.25% loss** — Correct answer
+- ⬜ **A.** 25% loss
+- ⬜ **B.** 20% loss
+- ✅ **C. 25% gain** — Correct answer
+- ⬜ **D.** 20% gain
 
 ## Submission
 
-- **Correct answer:** 0.25% loss
-- **Submitted at:** 2026-12-24T14:37:35.261Z
+- **Correct answer:** 25% gain
+- **Submitted at:** 2026-12-23T13:30:09.703Z
 - **Correct submission:** True
 
 ## Explanation
