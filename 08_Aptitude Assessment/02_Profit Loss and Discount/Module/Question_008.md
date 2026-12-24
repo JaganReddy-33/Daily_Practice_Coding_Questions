@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664722717adf4936768d777a`
+**Question ID:** `664722597adf4936768d771f`
 
-**Question ID:** `664722717adf4936768d777a`
+**Question ID:** `664722597adf4936768d771f`
 
 > ✅ Solved
 
 ## Question
 
-A shopkeeper earns a profit of 15% after selling a book at a 20% discount on the printed price. What is the ratio of the cost price and printed price of the book?
+If a person sells a 'sari' for Rs. 5200, making a profit of 30%, then what is the cost price of the sari?
 
 ## Answer choices
 
-- ⬜ **A.** 20:23
-- ⬜ **B.** 23:20
-- ✅ **C. 16:23** — Correct answer
-- ⬜ **D.** 23:16
+- ⬜ **A.** Rs. 4420
+- ✅ **B. Rs. 4000** — Correct answer
+- ⬜ **C.** Rs. 3900
+- ⬜ **D.** Rs. 3800
 
 ## Submission
 
-- **Correct answer:** 16:23
-- **Submitted at:** 2026-12-24T14:38:54.400Z
+- **Correct answer:** Rs. 4000
+- **Submitted at:** 2026-12-24T14:38:39.620Z
 - **Correct submission:** True
 
 ## Explanation
