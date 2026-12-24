@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664722aabc427c696e324239`
+**Question ID:** `66472287bc427c696e3238df`
 
-**Question ID:** `664722aabc427c696e324239`
+**Question ID:** `66472287bc427c696e3238df`
 
 > ✅ Solved
 
 ## Question
 
-Ramesh gets a profit of 20% in one trade and suffers a loss of 20% in the second when he sells 2 cycles for Rs. 4000 each. What is his profit or loss in the entire trade?
+Simran bought pet food worth Rs. 56,000. She then sold 1/3rd of it incurring a loss of 40%. What profit must she earn on the rest of the supplies to nullify this loss?
 
 ## Answer choices
 
-- ✅ **A. Loss = 4%** — Correct answer
-- ⬜ **B.** Loss = 16%
-- ⬜ **C.** Profit = 16%
-- ⬜ **D.** Profit = 4%
+- ⬜ **A.** 25%
+- ✅ **B. 20%** — Correct answer
+- ⬜ **C.** 45%
+- ⬜ **D.** 50%
 
 ## Submission
 
-- **Correct answer:** Loss = 4%
-- **Submitted at:** 2026-12-25T16:12:58.543Z
+- **Correct answer:** 20%
+- **Submitted at:** 2026-12-24T14:39:48.294Z
 - **Correct submission:** True
 
 ## Explanation
