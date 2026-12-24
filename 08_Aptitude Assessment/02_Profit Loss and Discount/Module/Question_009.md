@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `66472287bc427c696e3238df`
+**Question ID:** `664722717adf4936768d777a`
 
-**Question ID:** `66472287bc427c696e3238df`
+**Question ID:** `664722717adf4936768d777a`
 
 > ✅ Solved
 
 ## Question
 
-Simran bought pet food worth Rs. 56,000. She then sold 1/3rd of it incurring a loss of 40%. What profit must she earn on the rest of the supplies to nullify this loss?
+A shopkeeper earns a profit of 15% after selling a book at a 20% discount on the printed price. What is the ratio of the cost price and printed price of the book?
 
 ## Answer choices
 
-- ⬜ **A.** 25%
-- ✅ **B. 20%** — Correct answer
-- ⬜ **C.** 45%
-- ⬜ **D.** 50%
+- ⬜ **A.** 20:23
+- ⬜ **B.** 23:20
+- ✅ **C. 16:23** — Correct answer
+- ⬜ **D.** 23:16
 
 ## Submission
 
-- **Correct answer:** 20%
-- **Submitted at:** 2026-12-24T14:39:48.294Z
+- **Correct answer:** 16:23
+- **Submitted at:** 2026-12-24T14:38:54.400Z
 - **Correct submission:** True
 
 ## Explanation
