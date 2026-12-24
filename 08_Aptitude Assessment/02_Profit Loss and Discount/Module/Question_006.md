@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `6647223d7adf4936768d6cb9`
+**Question ID:** `664721e07adf4936768d5558`
 
-**Question ID:** `6647223d7adf4936768d6cb9`
+**Question ID:** `664721e07adf4936768d5558`
 
 > ✅ Solved
 
 ## Question
 
-The ratio of cost price and selling price is 4:5. What is the profit percent?
+Two bicycles were sold for Rs. 3990 each, gaining 5% on one and losing 5% on the other. What is the gain or loss percent on the whole transaction?
 
 ## Answer choices
 
-- ⬜ **A.** 10%
-- ⬜ **B.** 20%
-- ✅ **C. 25%** — Correct answer
-- ⬜ **D.** 30%
+- ⬜ **A.** Neither gain nor loss
+- ⬜ **B.** 2.5% gain
+- ⬜ **C.** 2.5% loss
+- ✅ **D. 0.25% loss** — Correct answer
 
 ## Submission
 
-- **Correct answer:** 25%
-- **Submitted at:** 2026-12-24T14:37:51.457Z
+- **Correct answer:** 0.25% loss
+- **Submitted at:** 2026-12-24T14:37:35.261Z
 - **Correct submission:** True
 
 ## Explanation
