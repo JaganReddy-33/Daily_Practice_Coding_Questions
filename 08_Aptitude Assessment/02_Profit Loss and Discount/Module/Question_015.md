@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `66472330bc427c696e3253c5`
+**Question ID:** `66472317bc427c696e325077`
 
-**Question ID:** `66472330bc427c696e3253c5`
+**Question ID:** `66472317bc427c696e325077`
 
 > ✅ Solved
 
 ## Question
 
-Rohit got a profit of 11½% by selling his old car. However, he realized that had he sold it for Rs. 8100 more, his profit would be 38.5%. At what price did he buy the car?
+Uma wants to gain a 15% profit on her sale of sugar. She buys 120 kg of sugar at Rs. 24 per kg to mix with 180 kg of sugar bought at Rs. 28 per kg. What is the selling price of the sugar mix?
 
 ## Answer choices
 
-- ⬜ **A.** Rs. 44500
-- ⬜ **B.** Rs. 55000
-- ⬜ **C.** Rs. 41000
-- ✅ **D. Rs. 30000** — Correct answer
+- ⬜ **A.** Rs. 8159
+- ✅ **B. Rs. 9108** — Correct answer
+- ⬜ **C.** Rs. 9756
+- ⬜ **D.** Rs. 8564
 
 ## Submission
 
-- **Correct answer:** Rs. 30000
-- **Submitted at:** 2026-12-26T13:11:18.962Z
+- **Correct answer:** Rs. 9108
+- **Submitted at:** 2026-12-25T16:14:32.809Z
 - **Correct submission:** True
 
 ## Explanation
