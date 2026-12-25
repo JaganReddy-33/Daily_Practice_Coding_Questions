@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664722fa7adf4936768da17d`
+**Question ID:** `664722de7adf4936768d9058`
 
-**Question ID:** `664722fa7adf4936768da17d`
+**Question ID:** `664722de7adf4936768d9058`
 
 > ✅ Solved
 
 ## Question
 
-Chaman sells 40 fans at a 10% profit. He wants a total of 20% profit on the entire sale. Since he got 160 fans at a rate of Rs. 100 each, at what profit must he sell the remaining fans?
+Guddi buys some oranges in a shop at 4 per rupee. She goes to another shop and buys the same number of oranges at 5 per rupee. She then combines them in a basket and sells them at 4 per rupee. Will she get a profit or loss? And how much?
 
 ## Answer choices
 
-- ✅ **A. 70/3%** — Correct answer
-- ⬜ **B.** 160/58%
-- ⬜ **C.** 30%
-- ⬜ **D.** 100/3%
+- ✅ **A. Profit = 100/9%** — Correct answer
+- ⬜ **B.** Loss = 100/9%
+- ⬜ **C.** Profit = 116/9%
+- ⬜ **D.** Loss = 116/9%
 
 ## Submission
 
-- **Correct answer:** 70/3%
-- **Submitted at:** 2026-12-25T16:14:06.628Z
+- **Correct answer:** Profit = 100/9%
+- **Submitted at:** 2026-12-25T16:13:53.390Z
 - **Correct submission:** True
 
 ## Explanation
