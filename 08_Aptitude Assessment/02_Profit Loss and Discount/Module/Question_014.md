@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `66472317bc427c696e325077`
+**Question ID:** `664722fa7adf4936768da17d`
 
-**Question ID:** `66472317bc427c696e325077`
+**Question ID:** `664722fa7adf4936768da17d`
 
 > ✅ Solved
 
 ## Question
 
-Uma wants to gain a 15% profit on her sale of sugar. She buys 120 kg of sugar at Rs. 24 per kg to mix with 180 kg of sugar bought at Rs. 28 per kg. What is the selling price of the sugar mix?
+Chaman sells 40 fans at a 10% profit. He wants a total of 20% profit on the entire sale. Since he got 160 fans at a rate of Rs. 100 each, at what profit must he sell the remaining fans?
 
 ## Answer choices
 
-- ⬜ **A.** Rs. 8159
-- ✅ **B. Rs. 9108** — Correct answer
-- ⬜ **C.** Rs. 9756
-- ⬜ **D.** Rs. 8564
+- ✅ **A. 70/3%** — Correct answer
+- ⬜ **B.** 160/58%
+- ⬜ **C.** 30%
+- ⬜ **D.** 100/3%
 
 ## Submission
 
-- **Correct answer:** Rs. 9108
-- **Submitted at:** 2026-12-25T16:14:32.809Z
+- **Correct answer:** 70/3%
+- **Submitted at:** 2026-12-25T16:14:06.628Z
 - **Correct submission:** True
 
 ## Explanation
