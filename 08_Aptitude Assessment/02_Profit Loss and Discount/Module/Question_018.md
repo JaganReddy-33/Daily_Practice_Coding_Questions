@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `66472388bc427c696e3266bc`
+**Question ID:** `6647236e7adf4936768dc03c`
 
-**Question ID:** `66472388bc427c696e3266bc`
+**Question ID:** `6647236e7adf4936768dc03c`
 
 > ✅ Solved
 
 ## Question
 
-Ajay incurred a loss of 20% by selling a vase for Rs. 2880. To get a profit of 20%, at what price should he sell the vase?
+A cheater manipulated his weighing machine so that it shows 1 kg for 970 grams. How much profit does he get?
 
 ## Answer choices
 
-- ✅ **A. Rs. 4320** — Correct answer
-- ⬜ **B.** Rs. 5760
-- ⬜ **C.** Rs. 1440
-- ⬜ **D.** Rs. 3500
+- ⬜ **A.** 397/100%
+- ⬜ **B.** 0.3%
+- ⬜ **C.** 0.03%
+- ✅ **D. 300/97%** — Correct answer
 
 ## Submission
 
-- **Correct answer:** Rs. 4320
-- **Submitted at:** 2026-12-26T13:12:44.299Z
+- **Correct answer:** 300/97%
+- **Submitted at:** 2026-12-26T13:12:11.263Z
 - **Correct submission:** True
 
 ## Explanation
