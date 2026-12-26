@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664723527adf4936768dba31`
+**Question ID:** `66472330bc427c696e3253c5`
 
-**Question ID:** `664723527adf4936768dba31`
+**Question ID:** `66472330bc427c696e3253c5`
 
 > ✅ Solved
 
 ## Question
 
-Rambabu sells paper planes at the rate of 20 planes for Re. 1. If he gets a profit of 20%, how many planes did he buy in 1 rupee?
+Rohit got a profit of 11½% by selling his old car. However, he realized that had he sold it for Rs. 8100 more, his profit would be 38.5%. At what price did he buy the car?
 
 ## Answer choices
 
-- ⬜ **A.** 16
-- ⬜ **B.** 40
-- ✅ **C. 24** — Correct answer
-- ⬜ **D.** 36
+- ⬜ **A.** Rs. 44500
+- ⬜ **B.** Rs. 55000
+- ⬜ **C.** Rs. 41000
+- ✅ **D. Rs. 30000** — Correct answer
 
 ## Submission
 
-- **Correct answer:** 24
-- **Submitted at:** 2026-12-26T13:11:35.338Z
+- **Correct answer:** Rs. 30000
+- **Submitted at:** 2026-12-26T13:11:18.962Z
 - **Correct submission:** True
 
 ## Explanation
