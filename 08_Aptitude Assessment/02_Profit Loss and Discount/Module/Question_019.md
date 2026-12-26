@@ -1,26 +1,26 @@
 # Profit and Loss Percentage MCQ
 
-**Question ID:** `664723f97adf4936768dcd68`
+**Question ID:** `66472388bc427c696e3266bc`
 
-**Question ID:** `664723f97adf4936768dcd68`
+**Question ID:** `66472388bc427c696e3266bc`
 
 > ✅ Solved
 
 ## Question
 
-A sold a car to B at a profit of 25%. B incurred a loss of 15% while selling the same car to C. A spent Rs. 50000 for this car. At what price did C buy it?
+Ajay incurred a loss of 20% by selling a vase for Rs. 2880. To get a profit of 20%, at what price should he sell the vase?
 
 ## Answer choices
 
-- ⬜ **A.** Rs. 62500
-- ⬜ **B.** Rs. 60000
-- ✅ **C. Rs. 53125** — Correct answer
-- ⬜ **D.** Rs. 90000
+- ✅ **A. Rs. 4320** — Correct answer
+- ⬜ **B.** Rs. 5760
+- ⬜ **C.** Rs. 1440
+- ⬜ **D.** Rs. 3500
 
 ## Submission
 
-- **Correct answer:** Rs. 53125
-- **Submitted at:** 2026-12-26T13:13:24.951Z
+- **Correct answer:** Rs. 4320
+- **Submitted at:** 2026-12-26T13:12:44.299Z
 - **Correct submission:** True
 
 ## Explanation
